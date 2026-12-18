@@ -1,0 +1,200 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f1e9;
+    color: #54392b;
+}
+
+.container {
+    max-width: 1100px;
+    /* Вычитаем по 20px с каждой стороны */
+    width: calc(100% - 40px);
+    margin: 0 auto;
+}
+
+header {
+    background: white;
+    padding: 15px 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #54392b;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #b58460;
+}
+
+.hero {
+    padding: 60px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.hero-text,
+.hero-image {
+    /* Вычитаем промежуток и делим ширину пополам */
+    width: calc((100% - 32px) / 2);
+}
+
+.hero h1 {
+    font-size: 44px;
+    margin: 0 0 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #786457;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #79513b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background: #54392b;
+}
+
+.menu {
+    padding: 30px 0 60px;
+}
+
+.menu h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    /* Три промежутка по 20px между четырьмя карточками */
+    width: calc((100% - 60px) / 4);
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #786457;
+    line-height: 1.5;
+}
+
+.card strong {
+    color: #79513b;
+    font-size: 18px;
+}
+
+footer {
+    background: #54392b;
+    color: white;
+    padding: 25px 0;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Планшет */
+@media (max-width: 900px) {
+    .hero-content {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .card {
+        /* Один промежуток между двумя карточками */
+        width: calc((100% - 20px) / 2);
+    }
+}
+
+/* Телефон */
+@media (max-width: 600px) {
+    .container {
+        /* Вычитаем по 16px с каждой стороны */
+        width: calc(100% - 32px);
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero,
+    .menu {
+        padding: 25px 0;
+    }
+
+    .button {
+        width: 100%;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
